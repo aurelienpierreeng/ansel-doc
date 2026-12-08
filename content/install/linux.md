@@ -1,7 +1,7 @@
 ---
 title: Install on Linux
 date: 2022-12-11
-lastmod: 2026-04-09
+lastmod: 2026-12-08
 draft: false
 weight: 10
 ---
@@ -34,18 +34,16 @@ For a better GUI, install [Roboto fonts](https://fonts.google.com/specimen/Robot
 
 The Ansel project provides an official AppImage package, built for the stable channel, every night at 00:00 UTC. This is the recommended way of installing Ansel, since it is fresh from the repository, always up-to-date, contains all necessary libraries and dependencies at their proper version, and ships updated lens databases for Lensfun.
 
-The AppImage is build on an Ubuntu 18.04 machine, which is old enough to support most currently-running Linux distributions.
+The AppImage is built on an Ubuntu 22.04 machine.
 
 ### Prerequisites
 
 - Install [Fuse2](https://docs.appimage.org/user-guide/troubleshooting/fuse.html),
-- Ensure your Linux distribution runs at least `libc`/`glibc` version 2.27, that is :
-	- Ubuntu ≥ 18.04,
-	- Fedora ≥ 28,
-	- Debian ≥ Buster,
-	- OpenSuse Leap ≥ 15.3.
-
-In practice, most Linux distributions released after 2018 and all distributions released after 2021 are good to go.
+- Ensure your Linux distribution runs at least `libc`/`glibc` version 2.35, that is :
+	- Ubuntu ≥ 22.04,
+	- Fedora ≥ 36,
+	- Debian ≥ 12 (Bookworm),
+	- openSUSE Leap ≥ 15.6.
 
 ### Downloads
 
